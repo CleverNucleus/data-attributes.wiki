@@ -28,6 +28,31 @@ We go to the directory `data/examplemod/attributes/` where we create the json fi
 
 That's all that is needed. Now whenever a point is added to Constitution, a point is also added to Max Health.
 
+#### Structure
+There are three items to a function:
+ - `attribute` refers to the registry key of the attribute that will be added to. 
+ - `behaviour` refers to _how_ the attribute will be modified (this can currently either be `FLAT` or `DIMINISHING`; this is a relatively big topic and has its own section below.
+ - `multiplier` refers to a multiplier applied to a modifier's value before it is applied. To use the above example, a value of 1 means that for every _one_ value of constitution changed, _one_ value of max health is changed. A value of 2 would mean that if 5 points were added to constitution, 10 points would be added to max health (5 * 2 = 10).
+
+***Behaviour***
+
+The type `FLAT` simply means that whatever value that is added to our attribute (in the above example this would be max health) it is added using: 
+```
+current value + adding value = resultant value.
+```
+The `DIMINISHING` type allows us to specify another addition type with _diminishing returns_. This type of addition is found in other games with advanced attribute systems: in Dota 2, Evasion is an attribute with a diminishing stacking bonus. If I have an entity with +20% evasion and the entity has an item that provides +30% evasion, one could expect a final value of +50% evasion - but this is wrong. The final value is actually about +38% evasion. It should be noted that this is assuming a max value of 100% evasion (a limit).
+
+Data Attributes uses the following equation when adding a positive value (addition):
+```
+max value * ((current value + adding value) / (max value + adding value)) = resultant value
+```
+and the following equation when adding a negative value (subtraction):
+```
+adding value + current value - (adding value * current value / max value) = resultant value
+```
+
+Note that the `behaviour` is applied last (_after_ the adding value is multiplied by the `multiplier`).
+
 #### How it works
 There are some things that should be noted about attribute functions:
  - _"added to"_ refers to any change in the _value_ of said attribute. 
