@@ -3,4 +3,4 @@ Data Attributes works using Minecraft's data system. The file hierarchy for this
 
 INSERT PIC
 
-Before embarking on creating a datapack with Data Attributes, or using Data Attributes as a mod dependency, please familiarise yourself with [Overrides](), [Entity Types](), [Attribute Functions]() and [Attribute Properties]().
+Before embarking on creating a datapack with Data Attributes, or using Data Attributes as a mod dependency, please familiarise yourself with [Overrides](https://github.com/CleverNucleus/DataAttributes/wiki/Overrides), [Entity Types](https://github.com/CleverNucleus/DataAttributes/wiki/Entity-Types), [Attribute Functions](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions) and [Attribute Properties](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Properties).
