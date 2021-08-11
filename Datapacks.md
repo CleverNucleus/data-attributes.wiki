@@ -1,6 +1,10 @@
 ### Structure
 Data Attributes works using Minecraft's data system. The file hierarchy for this is: `data/namespace/attributes/`. Where `namespace` is either the default `minecraft` or any given modid. By default, nothing exists in this directory, as all json data is optional. However, a fully populated directory contains `entity_types.json`, `functions.json`, `properties.json` and `overrides/` (which is a folder).
 
+INSERT PIC
+
+Before embarking on creating a datapack with Data Attributes, or using Data Attributes as a mod dependency, please familiarise yourself with [Overrides](), [Entity Types](), [Attribute Functions]() and [Attribute Properties]().
+
 ### Overrides
 All entity attributes' data can be overridden using json files. This data includes an entity attributes default, minimum and maximum values, and its translation key. For example:
 
