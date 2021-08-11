@@ -40,4 +40,4 @@ We now have an attribute registered to the game. In our language file we can add
 "examplemod.attribute.name.max_mana": "Max Mana"
 ```
 
-Although our attribute is registered to the game, it won't be present on any living entity yet. The next step is to attach it to an entity's attribute container - see [Entity Types](https://github.com/CleverNucleus/DataAttributes/wiki/Datapacks#entity-types).
+Although our attribute is registered to the game, it won't be present on any living entity yet. The next step is to attach it to an entity's attribute container - see [Entity Types](https://github.com/CleverNucleus/DataAttributes/wiki/Entity-Types).
