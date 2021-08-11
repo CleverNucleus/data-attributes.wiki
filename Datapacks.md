@@ -44,7 +44,7 @@ We now have an attribute registered to the game. In our language file we can add
 "examplemod.attribute.name.max_mana": "Max Mana"
 ```
 
-Although our attribute is registered to the game, it won't be present on any living entity yet. The next step is to attach it to an entity's attribute container - see [Entity Types]().
+Although our attribute is registered to the game, it won't be present on any living entity yet. The next step is to attach it to an entity's attribute container - see [Entity Types](https://github.com/CleverNucleus/DataAttributes/wiki/Datapacks#entity-types).
 
 ### Entity Types
 Every entity registered to the game has an entity type, which has a registry key associated with it (such as the player, which has the registry key `minecraft:player`). Every entity that is an instance of `LivingEntity` has an attribute container, which holds all the attributes attached to that entity. An attribute attached to an entity also has a default value (this is different from the default value of the attribute _itself_, as it can be different for different entities). Data Attributes allows you to add attributes to an entity's attribute container and/or change the default value of attributes already added.
