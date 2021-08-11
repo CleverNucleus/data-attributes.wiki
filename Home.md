@@ -1,9 +1,9 @@
 ### Welcome
 This wiki documents the following: 
  - Using Data Attributes as a dependency for your mod (Gradle).
- - Changing attribute's default, minimum and maximum values, as well as their translation key (Not Finished).
- - Adding new attributes (Not Finished).
- - Modifying the contents of a living entity's attribute container (Not Finished).
+ - Changing attribute's default, minimum and maximum values, as well as their translation key.
+ - Adding new attributes.
+ - Modifying the contents of a living entity's attribute container.
  - Attribute Functions (Not Finished).
  - Attribute Properties (Not Finished).
  - Relevant Json formatting (Not Finished).
