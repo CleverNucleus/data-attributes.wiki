@@ -75,3 +75,56 @@ The important points to take away from this wall of text are:
  - Upon the removal of modifiers, all modifiers applied as a result of attribute functions are removed as well.
  - Modifiers are _slightly_ more dynamic; referencing the above scenario, if we increased our value of constitution from 4 to 8, our +50% would increase the amount added to 4, giving us a total value of 12. Likewise, this would increase the amount added to max health (from +2 to +4).
 
+#### Example 3
+Building off of the previous example (Example 2), lets say we want constitution to _also_ increase our armor toughness; but, we want every 1 point of constitution to add 0.25 points in armor toughness (or, every 4 points in constitution to add 1 point in armor toughness). We modify `functions.json` to have the following:
+
+```
+{
+    "values": {
+        "examplemod:constitution" [
+            {
+                "attribute": "minecraft:generic.max_health",
+                "behaviour": "FLAT",
+                "multiplier": 1.0
+            },
+            {
+                "attribute": "minecraft:generic.armor_toughness",
+                "behaviour": "FLAT",
+                "multiplier": 0.25
+            }
+        ]
+    }
+}
+```
+
+That's all that is needed; note how an attribute (in this case constitution) can have any number of functions attached - however, each function must be unique in that you cannot have two functions with the same `attribute` tag.
+
+#### Recursion
+The keen eye among you may have noticed that there is an opportunity for recursion/infinite attributes. Lets show how this might be done:
+
+```
+{
+    "values": {
+        "examplemod:constitution" [
+            {
+                "attribute": "minecraft:generic.max_health",
+                "behaviour": "FLAT",
+                "multiplier": 1.0
+            }
+        ],
+        "minecraft:generic.max_health" [
+            {
+                "attribute": "examplemod:constitution",
+                "behaviour": "FLAT",
+                "multiplier": 1.0
+            }
+        ]
+    }
+}
+```
+
+Looking at our `functions.json` file, we can see that when we add a point to constitution, a point is added to max health; but when a point is added to max health, a point is added to constitution - _"it would seem we have a vicious cycle on our hands"_. One could even see how a huge chain of attributes could accidentally become recursive. Constitution adds to Max Health adds to Strength adds to Armor adds to Knockback Resistance adds to Constitution... Not to mention that since each attribute can have many functions attached, the tree of possible combinations resulting in recursion can be extensive.
+
+Therefore, Data Attributes implements protections against this. When the `functions.json` files are read and assembled, the functions tree is scanned for loops. Any loops found are broken by removing the first function found that results in a loop. The specific function that would be removed for a specific set of circumstances is unreliable, just that it is impossible for loops to form. This is done so that checks do not have to be made _in game_, which could cause lag.
+
+That being said, developers and pack creators alike should still be careful not to create loops.
