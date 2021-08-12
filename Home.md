@@ -4,7 +4,7 @@ This wiki documents the following:
  - Changing attribute's default, minimum and maximum values, as well as their translation key.
  - Adding new attributes.
  - Modifying the contents of a living entity's attribute container.
- - Attribute Functions (Not Finished).
+ - Attribute Functions.
  - Attribute Properties (Not Finished).
  - Relevant Json formatting (Not Finished).
  - API structure and usage (Not Finished).
