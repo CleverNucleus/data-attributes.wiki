@@ -5,8 +5,8 @@ This wiki documents the following:
  - Adding new attributes.
  - Modifying the contents of a living entity's attribute container.
  - Attribute Functions.
- - Attribute Properties (Not Finished).
- - Relevant Json formatting (Not Finished).
+ - Attribute Properties.
+ - Relevant Json formatting.
  - API structure and usage (Not Finished).
 
 To navigate the wiki, please use the sidebar.
