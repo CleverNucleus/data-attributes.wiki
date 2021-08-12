@@ -7,7 +7,7 @@ This wiki documents the following:
  - Attribute Functions.
  - Attribute Properties.
  - Relevant Json formatting.
- - API structure and usage (Not Finished).
+ - API structure and usage.
 
 To navigate the wiki, please use the sidebar.
 
