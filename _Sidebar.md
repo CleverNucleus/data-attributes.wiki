@@ -15,3 +15,6 @@
   - [Example 3](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions#example-3)
   - [Recursion](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions#recursion)
 - [Attribute Properties](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Properties)
+  - [Example 1](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Properties#example-1)
+  - [Example 2](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Properties#example-2)
+  - [Use cases](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Properties#use-cases)
