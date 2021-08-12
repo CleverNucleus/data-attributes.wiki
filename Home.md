@@ -24,7 +24,7 @@ At the time of writing, Jitpack does not support Java 16 yet and cannot be used 
 
 ```
 dependencies {
-    modImplementation "curse.maven:dataattributes-TODO:TODO"
+    modImplementation "curse.maven:dataattributes-514734:3423345"
 }
 ```
 Please note that Data Attributes requires Fabric API, so your `build.gradle` will have to accommodate that.
