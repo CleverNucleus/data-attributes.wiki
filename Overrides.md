@@ -17,7 +17,7 @@ We add the following to `generic.armor.json`:
     "defaultValue": 0.0,
     "minValue": 0.0,
     "maxValue": 100.0,
-    "attribute.name.generic.armor"
+    "translationKey": "attribute.name.generic.armor"
 }
 ```
 
@@ -31,7 +31,7 @@ Say we have a mod with a modid `examplemod`, and we want to add the attribute `m
     "defaultValue": 0.0,
     "minValue": 0.0,
     "maxValue": 10000.0,
-    "examplemod.attribute.name.max_mana"
+    "translationKey": "examplemod.attribute.name.max_mana"
 }
 ```
 
