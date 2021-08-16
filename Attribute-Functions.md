@@ -15,7 +15,7 @@ We go to the directory `data/examplemod/attributes/` where we create the json fi
 ```
 {
     "values": {
-        "examplemod:constitution" [
+        "examplemod:constitution": [
             {
                 "attribute": "minecraft:generic.max_health",
                 "behaviour": "FLAT",
@@ -81,7 +81,7 @@ Building off of the previous example (Example 2), lets say we want constitution 
 ```
 {
     "values": {
-        "examplemod:constitution" [
+        "examplemod:constitution": [
             {
                 "attribute": "minecraft:generic.max_health",
                 "behaviour": "FLAT",
@@ -105,14 +105,14 @@ The keen eye among you may have noticed that there is an opportunity for recursi
 ```
 {
     "values": {
-        "examplemod:constitution" [
+        "examplemod:constitution": [
             {
                 "attribute": "minecraft:generic.max_health",
                 "behaviour": "FLAT",
                 "multiplier": 1.0
             }
         ],
-        "minecraft:generic.max_health" [
+        "minecraft:generic.max_health": [
             {
                 "attribute": "examplemod:constitution",
                 "behaviour": "FLAT",
