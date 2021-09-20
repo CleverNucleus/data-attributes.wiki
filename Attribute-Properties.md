@@ -7,17 +7,17 @@ Say we have our examplemod, and we want to assign a `rarity` value to each attri
 {
     "values": {
         "minecraft:generic.max_health": {
-            "rarity": 0.5
+            "rarity": "0.5"
         },
         "minecraft:generic.armor": {
-            "rarity": 0.6
+            "rarity": "0.6"
         },
         etc...
     }
 }
 ```
 
-Where `etc...` would be the rest of the attributes. Here we are adding the `rarity` property to the some Max Health and Armor and assigning each property a relevant value. 
+Where `etc...` would be the rest of the attributes. Here we are adding the `rarity` property to the some Max Health and Armor and assigning each property a relevant value. Note how the value is a string: this is so that floating point numbers can be parsed without a loss in precision, but also so that other data can be appended to attributes - not just numbers.
 
 #### Example 2
 In this example we just want to assign a `special` boolean to a custom attribute `examplemod:magic`. If an attribute has the special property we can say it is true, if the attribute does not have the special property we can say it is false. Since it is just a case of _having_ the property or not, the value doesn't matter and can just be 0.
@@ -26,7 +26,7 @@ In this example we just want to assign a `special` boolean to a custom attribute
 {
     "values": {
         "examplemod:magic": {
-            "special": 0.0
+            "special": "0.0"
         }
     }
 }
