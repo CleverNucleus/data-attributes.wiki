@@ -10,7 +10,7 @@ The implementation of attribute functions is out of the scope of this wiki, but 
 Say the player has the attribute constitution; and for every point added in constitution, a point is also added to max health. This would be done using an attribute function. Functions allow for an attribute to influence another attribute (or a collection of attributes), which can then also have functions. 
 
 #### Example 2
-Using [Example 1]() as a reference, this example shows how we might implement it. Say we have our examplemod, and we've added the attribute Constitution (see [Overrides](https://github.com/CleverNucleus/DataAttributes/wiki/Overrides)), but now we want to make it so that for every point added to constitution, a point is added to max health and half a point is added to armor.
+Using [Example 1](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions#example-1) as a reference, this example shows how we might implement it. Say we have our examplemod, and we've added the attribute Constitution (see [Overrides](https://github.com/CleverNucleus/DataAttributes/wiki/Overrides)), but now we want to make it so that for every point added to constitution, a point is added to max health and half a point is added to armor.
 
 We go to the directory `data/examplemod/attributes/` where we create the json file `functions.json`. Inside this file, we add the following:
 
