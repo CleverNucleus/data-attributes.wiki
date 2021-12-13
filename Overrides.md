@@ -1,3 +1,5 @@
+#### 1.17.1
+
 All entity attributes' data can be overridden using json files. This data includes an entity attributes default, minimum and maximum values, and its translation key. For example:
 
 #### Example 1
