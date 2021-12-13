@@ -24,7 +24,7 @@ At the time of writing, Jitpack does not support Java 16 yet and cannot be used 
 
 ```
 dependencies {
-    modImplementation "curse.maven:dataattributes-514734:3428743"
+    modImplementation "curse.maven:dataattributes-<projectId>:<fileId>"
 }
 ```
 The last number after the colon refers to the file id; you should always try to use the latest file. Instead of using cursemaven, it is recommended to download the DataAttributes github repository and publish it to your local maven, and using the implementation that way as cursemaven can be slow and because it's better to use a full maven artifact rather than just adding a completely built dependency.
