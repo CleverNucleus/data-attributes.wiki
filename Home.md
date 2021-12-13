@@ -27,6 +27,6 @@ dependencies {
     modImplementation "curse.maven:dataattributes-514734:3428743"
 }
 ```
-The last number after the colon refers to the file id; you should always try to use the latest file.
+The last number after the colon refers to the file id; you should always try to use the latest file. Instead of using cursemaven, it is recommended to download the DataAttributes github repository and publish it to your local maven, and using the implementation that way as cursemaven can be slow and because it's better to use a full maven artifact rather than just adding a completely built dependency.
 
 Please note that Data Attributes requires Fabric API, so your `build.gradle` will have to accommodate that.
