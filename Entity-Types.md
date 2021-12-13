@@ -1,3 +1,5 @@
+#### 1.17.x and 1.18.x
+
 Every entity registered to the game has an entity type, which has a registry key associated with it (such as the player, which has the registry key `minecraft:player`). Every entity that is an instance of `LivingEntity` has an attribute container, which holds all the attributes attached to that entity. An attribute attached to an entity also has a default value (this is different from the default value of the attribute _itself_, as it can be different for different entities). Data Attributes allows you to add attributes to an entity's attribute container and/or change the default value of attributes already added.
 
 #### Example 1
