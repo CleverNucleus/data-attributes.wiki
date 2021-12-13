@@ -29,6 +29,7 @@ We go to the directory `data/examplemod/attributes/` where we create the json fi
 
 That's all that is needed. Now whenever a point is added to Constitution, a point is also added to Max Health and half a point is added to Armor. Note that the value assigned is a multiplier. If we added `+5` to Constitution, we would add `+(5 * 1.0)=5` to Max Health and `+(5 * 0.5)=2.5` to Armor.
 
+Additionally, please visit the 1.17.x section on [Recursion](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions#recursion), as it applies to 1.18.x as well.
 
 #### 1.17.x
 
