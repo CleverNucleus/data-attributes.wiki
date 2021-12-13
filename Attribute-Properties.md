@@ -1,3 +1,5 @@
+#### 1.17.x and 1.18.x
+
 Apart from [attribute functions](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions), the second thing added to entity attributes are attribute properties. Properties, in this context, are simply extra bits of information that can be appended to an attribute. These extra bits of information are structured as a map (a set of entries containing a key-value pair, for the illiterate among you).
 
 #### Example 1
