@@ -17,6 +17,7 @@
   - [Example 1](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Properties#example-1)
   - [Example 2](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Properties#example-2)
   - [Use cases](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Properties#use-cases)
+- [API](https://github.com/CleverNucleus/DataAttributes/wiki/API)
 ***
 #### 1.17.1
 - [Home](https://github.com/CleverNucleus/DataAttributes/wiki)
