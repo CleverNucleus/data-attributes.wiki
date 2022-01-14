@@ -1,10 +1,8 @@
-#### 1.18.x
-
 Entity attributes have five data points that can be overridden using json files; see the following.
 
+ - Fallback Value `fallbackValue`: the value that, should something go wrong, this attribute's instance defers to (this almost never has any actual impact in-game, other than setting the initial value if it isn't otherwise provided).
  - Minimum Value `minValue`: the minimum value that this attribute's instance is clamped to.
  - Maximum Value `maxValue`: the maximum value that this attribute's instance is clamped to.
- - Fallback Value `fallbackValue`: the value that, should something go wrong, this attribute's instance defers to (this almost never has any actual impact in-game).
  - Translation Key `translationKey`: the key that gets the display name of the attribute.
  - Stacking Behaviour `stackingBehaviour`: determines how different sources of the attribute's value add together (either FLAT or DIMINISHING).
 
@@ -13,7 +11,7 @@ Json overrides can be used to either override pre-existing attributes, either va
 #### Example 1
 ```
 {
-    "defaultValue": 0.0,
+    "fallbackValue": 0.0,
     "minValue": 0.0,
     "maxValue": 30.0,
     "translationKey": "attribute.name.generic.armor",
@@ -21,16 +19,11 @@ Json overrides can be used to either override pre-existing attributes, either va
 }
 ```
 
-If you wanted to modify the maximum armor value, you would simply change `maxValue`. See Example 1 for 1.17.x also, as the only change between 1.18.x and 1.17.x is the stacking behaviour.
+If you wanted to modify the maximum armor value, you would simply change `maxValue`.
 
-#### 1.17.x
-
-All entity attributes' data can be overridden using json files. This data includes an entity attributes default, minimum and maximum values, and its translation key. For example:
-
-#### Example 1
 Minecraft's armor attribute has the following:
 ```
-default value = 0.0
+fallback value = 0.0
 minimum value = 0.0
 maximum value = 30.0
 translation key = "attribute.name.generic.armor"
@@ -41,10 +34,11 @@ We add the following to `generic.armor.json`:
 
 ```
 {
-    "defaultValue": 0.0,
+    "fallbackValue": 0.0,
     "minValue": 0.0,
     "maxValue": 100.0,
-    "translationKey": "attribute.name.generic.armor"
+    "translationKey": "attribute.name.generic.armor",
+    "stackingBehaviour": "FLAT"
 }
 ```
 
@@ -55,10 +49,11 @@ Say we have a mod with a modid `examplemod`, and we want to add the attribute `m
 
 ```
 {
-    "defaultValue": 0.0,
+    "fallbacktValue": 0.0,
     "minValue": 0.0,
     "maxValue": 10000.0,
-    "translationKey": "examplemod.attribute.name.max_mana"
+    "translationKey": "examplemod.attribute.name.max_mana",
+    "stackingBehaviour": "FLAT"
 }
 ```
 
