@@ -15,4 +15,4 @@ data
         └ properties.json
 ```
 
-Before creating a datapack with Data Attributes, or using Data Attributes as a mod dependency, please familiarise yourself with [Overrides](https://github.com/CleverNucleus/DataAttributes/wiki/Overrides), [Entity Types](https://github.com/CleverNucleus/DataAttributes/wiki/Entity-Types), [Attribute Functions](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions) and [Attribute Properties](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Properties).
+Before creating a datapack with Data Attributes, or using Data Attributes as a mod dependency, please familiarise yourself with [Overrides](https://github.com/CleverNucleus/DataAttributes/wiki/Overrides-1.17.1), [Entity Types](https://github.com/CleverNucleus/DataAttributes/wiki/Entity-Types), [Attribute Functions](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions-1.17.1) and [Attribute Properties](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Properties).
