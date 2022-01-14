@@ -20,8 +20,6 @@ repositories {
     }
 }
 ```
-At the time of writing, Jitpack does not support Java 16/17 yet and cannot be used to get builds. Instead, cursemaven can be used.
-
 ```
 dependencies {
     modImplementation "curse.maven:dataattributes-<projectId>:<fileId>"
@@ -29,6 +27,6 @@ dependencies {
 ```
 The last number after the colon refers to the file id; you should always try to use the latest file. 
 
-Instead of using cursemaven, it is recommended to download the DataAttributes github repository and publish it to your local maven, and using the implementation that way as cursemaven can be slow and because it's better to use a full maven artifact rather than just adding a completely built dependency.
+Instead of using cursemaven, it is recommended to download the DataAttributes github repository and publish it to your local maven; implementing DataAttributes this way is advantageous as cursemaven can be slow and it is better to use a full maven artifact rather than just adding a completely built dependency.
 
 Please note that Data Attributes requires Fabric API, so your `build.gradle` will have to accommodate that.
