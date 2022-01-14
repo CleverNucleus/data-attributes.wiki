@@ -12,9 +12,6 @@
 - [Attribute Functions](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions)
   - [Example 1](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions#example-1)
   - [Example 2](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions#example-2)
-  - [Structure](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions#structure)
-  - [How it works](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions#how-it-works)
-  - [Example 3](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions#example-3)
   - [Recursion](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions#recursion)
 ***
 #### 1.17.1
