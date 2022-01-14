@@ -2,12 +2,13 @@
 - [Home](https://github.com/CleverNucleus/DataAttributes/wiki)
 - [Datapacks](https://github.com/CleverNucleus/DataAttributes/wiki/Datapacks)
   - [Structure](https://github.com/CleverNucleus/DataAttributes/wiki/Datapacks#structure)
+- [Overrides](https://github.com/CleverNucleus/DataAttributes/wiki/Overrides)
 ***
 #### 1.17.1
 - [Home](https://github.com/CleverNucleus/DataAttributes/wiki)
 - [Datapacks](https://github.com/CleverNucleus/DataAttributes/wiki/Datapacks-1.17.1)
   - [Structure](https://github.com/CleverNucleus/DataAttributes/wiki/Datapacks-1.17.1#structure)
-- [Overrides](https://github.com/CleverNucleus/DataAttributes/wiki/Overrides)
+- [Overrides](https://github.com/CleverNucleus/DataAttributes/wiki/Overrides-1.17.1)
   - [Example 1](https://github.com/CleverNucleus/DataAttributes/wiki/Overrides#example-1)
   - [Example 2](https://github.com/CleverNucleus/DataAttributes/wiki/Overrides#example-2)
 - [Stacking Behaviour](https://github.com/CleverNucleus/DataAttributes/wiki/Stacking-Behaviour)
