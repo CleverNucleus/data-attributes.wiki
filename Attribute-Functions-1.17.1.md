@@ -8,7 +8,7 @@ This is common in many games: Dota 2 has the primary attributes Strength, Dexter
 Attribute Functions provide this functionality to Minecraft. 
 
 #### Example 2
-Using [Example 1]() as a reference, this example shows how we might implement it. Say we have our examplemod, and we've added the attribute Constitution (see [Overrides](https://github.com/CleverNucleus/DataAttributes/wiki/Overrides)), but now we want to make it so that for every point added to constitution, a point is added to max health.
+Using [Example 1](https://github.com/CleverNucleus/DataAttributes/wiki/Attribute-Functions-1.17.1#example-1) as a reference, this example shows how we might implement it. Say we have our examplemod, and we've added the attribute Constitution (see [Overrides](https://github.com/CleverNucleus/DataAttributes/wiki/Overrides)), but now we want to make it so that for every point added to constitution, a point is added to max health.
 
 We go to the directory `data/examplemod/attributes/` where we create the json file `functions.json`. Inside this file, we add the following:
 
