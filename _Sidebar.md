@@ -1,3 +1,7 @@
+#### 1.18.1
+- [Home](https://github.com/CleverNucleus/DataAttributes/wiki)
+***
+#### 1.17.1
 - [Home](https://github.com/CleverNucleus/DataAttributes/wiki)
 - [Datapacks](https://github.com/CleverNucleus/DataAttributes/wiki/Datapacks)
   - [Structure](https://github.com/CleverNucleus/DataAttributes/wiki/Datapacks#structure)
