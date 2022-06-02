@@ -16,8 +16,8 @@ We go to the directory `data/examplemod/attributes/` where we create the json fi
 {
     "values": {
         "examplemod:constitution": {
-            "minecraft:generic.max_health": "1.0",
-            "minecraft:generic.armor": "0.5"
+            "minecraft:generic.max_health": 1.0,
+            "minecraft:generic.armor": 0.5
         }
     }
 }
@@ -38,7 +38,7 @@ The keen eye among you may have noticed that there is an opportunity for recursi
         },
         "minecraft:generic.max_health": {
             "examplemod:constitution": 1.0
-        }]
+        }
     }
 }
 ```
