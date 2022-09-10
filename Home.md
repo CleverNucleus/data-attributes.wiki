@@ -1,3 +1,5 @@
+[![](https://github.com/CleverNucleus/PlayerEx/blob/master/img/alert.png?raw=true)](https://clevernucleus.github.io/dataattributes-1.18.2_home)
+
 ### Welcome
 This wiki documents the following: 
  - Using Data Attributes as a dependency for your mod (Gradle).
